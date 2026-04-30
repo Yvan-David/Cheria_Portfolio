@@ -30,6 +30,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Toaster } from "@/components/ui/sonner";
 import { toast } from "sonner";
 import myphoto from "@/assets/picture1.png";
+import profile from "@/assets/profile.jpeg";
 import myvideo from "@/assets/trackingvideo.mp4";
 import smartgrid from "@/assets/smartgridenergymodelling.png";
 import solartracking from "@/assets/solartracking.png";
@@ -60,7 +61,7 @@ const Navbar = () => {
         <div className="flex justify-between h-16 items-center">
           <div className="flex-shrink-0 flex items-center gap-2">
             <img 
-              src={myphoto} 
+              src={profile} 
               alt="Profile" 
               className="h-8 w-8 rounded-full object-cover border border-slate-200"
             />
